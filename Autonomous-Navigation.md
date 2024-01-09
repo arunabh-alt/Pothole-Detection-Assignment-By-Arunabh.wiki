@@ -1,7 +1,27 @@
 # Obstacle Avoidance and Position Tracking Node
 
-This Python script defines a ROS2 node named `ObstacleAvoidanceAndPositionTracking` that combines obstacle avoidance behavior and position tracking for a mobile robot. Here's a detailed explanation of the key points in the code:
+This Python script defines a ROS2 node named `ObstacleAvoidanceAndPositionTracking` that combines obstacle avoidance behavior and position tracking for a mobile robot.
 
+# Table of Contents
+
+1. [Introduction](#introduction)
+2. [Node Initialization](#node-initialization)
+3. [Subscriptions](#subscriptions)
+4. [Publisher](#publisher)
+5. [Initialization and Parameters](#initialization-and-parameters)
+6. [Scan Callback](#scan-callback)
+7. [Odometry Callback](#odometry-callback)
+8. [Distance Between Poses](#distance-between-poses)
+9. [Camera Info Callback](#camera-info-callback)
+10. [Pothole Count Callback](#pothole-count-callback)
+11. [Stop Initial Movement](#stop-initial-movement)
+12. [Main Function](#main-function)
+13. [Script Execution](#script-execution)
+14. [About](#about)
+15. [Associated URLs](#associated-urls)
+## Introduction
+
+This Python script defines a ROS2 node named `ObstacleAvoidanceAndPositionTracking` that combines obstacle avoidance behavior and position tracking for a mobile robot. Here's a detailed explanation of the key points in the code:
 ## Node Initialization
 
 The `ObstacleAvoidanceAndPositionTracking` class inherits from `rclpy.node.Node` and is initialized with the node name `'obstacle_avoidance_and_position_tracking'`.
@@ -58,3 +78,14 @@ The `main` function initializes the ROS2 node, creates an instance of `ObstacleA
 The `if __name__ == '__main__':` block ensures that the script runs when executed directly.
 
 Overall, this script demonstrates a ROS2 node that combines obstacle avoidance and position tracking functionalities for a mobile robot. It subscribes to relevant sensor data, processes it to control the robot's behavior, and provides insights into the robot's position and pothole count.
+## About
+
+This section provides additional information about the project, its goals, and contributors.
+
+---
+
+## Associated URLs
+
+- [GitHub Repository](https://github.com/arunabh-alt/Arunabh_Pothole_Assignment_27674565.git)
+- [Documentation](https://github.com/arunabh-alt/Arunabh_Pothole_Assignment_27674565/wiki)
+- [Issue Tracker](https://github.com/arunabh-alt/Arunabh_Pothole_Assignment_27674565/issues)
