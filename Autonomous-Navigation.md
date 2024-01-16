@@ -53,13 +53,27 @@ The `scan_callback` function processes laser scan data to perform obstacle avoid
 
 The `odometry_callback` function handles odometry data for position tracking. The initial position is stored during the initial movement. The current position is continuously updated in the `positions` list. Checks are performed to determine when the robot returns to its initial position.
 
-## Distance Between Poses
 
-The `distance_between_poses` function calculates the Euclidean distance between two `Pose` objects.
+This repository contains code for a robot odometry system implemented in Python. The key components are explained below.
 
-## Camera Info Callback
+The `distance_between_poses` function calculates the Euclidean distance between two Pose objects in a three-dimensional space. It handles cases where poses are unavailable or incomplete gracefully.
 
-The `camera_info_callback` function processes camera information.
+```python
+def distance_between_poses(self, pose1, pose2):
+    # Check if either pose is None
+    if pose1 is None or pose2 is None:
+        return float('inf')  # or any large value to indicate infinite distance
+
+    # Check if the 'position' attribute is present in the poses
+    if hasattr(pose1, 'position') and hasattr(pose2, 'position'):
+        # Calculate the Euclidean distance between two Pose objects
+        return ((pose1.position.x - pose2.position.x)**2 +
+                (pose1.position.y - pose2.position.y)**2 +
+                (pose1.position.z - pose2.position.z)**2)**0.5
+    else:
+        return float('inf')
+
+
 
 ## Pothole Count Callback
 
