@@ -72,7 +72,7 @@ def distance_between_poses(self, pose1, pose2):
                 (pose1.position.z - pose2.position.z)**2)**0.5
     else:
         return float('inf')
-
+```
 
 
 ## Pothole Count Callback
